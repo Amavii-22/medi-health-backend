@@ -1,0 +1,30 @@
+{
+  "disease": "Heart",
+  "algorithm": "Logistic Regression (C=0.5)",
+  "accuracy": 81.58,
+  "precision": 81.59,
+  "recall": 81.58,
+  "f1_score": 81.53,
+  "roc_auc": 88.71,
+  "cv_accuracy": 83.61,
+  "overfit_gap": 3.82,
+  "n_features_selected": 10,
+  "selected_features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "n_train_samples": 226,
+  "n_test_samples": 76,
+  "n_classes": 2,
+  "binary_converted": false,
+  "duplicates_removed": 723,
+  "training_date": "2026-05-07T14:31:58.191119"
+}

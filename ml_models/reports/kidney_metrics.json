@@ -1,0 +1,32 @@
+{
+  "disease": "Kidney",
+  "algorithm": "Random Forest",
+  "accuracy": 80.0,
+  "precision": 64.0,
+  "recall": 80.0,
+  "f1_score": 71.11,
+  "roc_auc": 51.47,
+  "cv_accuracy": 85.68,
+  "overfit_gap": 5.33,
+  "n_features_selected": 12,
+  "selected_features": [
+    "Age of the patient",
+    "Blood pressure (mm/Hg)",
+    "Specific gravity of urine",
+    "Albumin in urine",
+    "Red blood cells in urine",
+    "Pus cells in urine",
+    "Serum creatinine (mg/dl)",
+    "Hemoglobin level (gms)",
+    "White blood cell count (cells/cumm)",
+    "Hypertension (yes/no)",
+    "Appetite (good/poor)",
+    "Pedal edema (yes/no)"
+  ],
+  "n_train_samples": 24648,
+  "n_test_samples": 5135,
+  "n_classes": 2,
+  "binary_converted": true,
+  "duplicates_removed": 0,
+  "training_date": "2026-05-07T14:32:08.425244"
+}

@@ -1,0 +1,32 @@
+{
+  "disease": "Diabetes",
+  "algorithm": "Logistic Regression (C=0.5)",
+  "accuracy": 86.06,
+  "precision": 86.02,
+  "recall": 86.06,
+  "f1_score": 86.03,
+  "roc_auc": 93.32,
+  "cv_accuracy": 85.92,
+  "overfit_gap": -0.14,
+  "n_features_selected": 12,
+  "selected_features": [
+    "age",
+    "physical_activity_minutes_per_week",
+    "family_history_diabetes",
+    "bmi",
+    "waist_to_hip_ratio",
+    "systolic_bp",
+    "cholesterol_total",
+    "ldl_cholesterol",
+    "glucose_fasting",
+    "glucose_postprandial",
+    "insulin_level",
+    "hba1c"
+  ],
+  "n_train_samples": 75000,
+  "n_test_samples": 25000,
+  "n_classes": 2,
+  "binary_converted": false,
+  "duplicates_removed": 0,
+  "training_date": "2026-05-07T14:31:56.094427"
+}
